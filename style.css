@@ -1215,7 +1215,7 @@ body.is-loaded [data-split] .word > span { transform: none; }
 .contact-card--photo {
   background:
     linear-gradient(90deg, rgba(28,21,16,.82) 0%, rgba(28,21,16,.93) 45%, rgba(28,21,16,.97) 100%),
-    url("https://images.unsplash.com/photo-1601643153424-d42265988ce8?fm=jpg&q=70&w=1600&auto=format&fit=crop") center / cover no-repeat,
+    url("https://images.unsplash.com/photo-1505695044222-61d7ff153f23?fm=jpg&q=70&w=1600&auto=format&fit=crop") center / cover no-repeat,
     var(--surface-2);
 }
 
