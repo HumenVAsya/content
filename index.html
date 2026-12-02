@@ -45,8 +45,6 @@
       <nav class="nav" id="nav" aria-label="Головне меню">
         <a href="#process" class="nav__link">Як працюємо</a>
         <a href="#pricing" class="nav__link">Тарифи</a>
-        <a href="#video" class="nav__link">Відео</a>
-        <a href="#photo" class="nav__link">Фото</a>
         <a href="#faq" class="nav__link">FAQ</a>
         <a href="#contacts" class="nav__link">Контакти</a>
         <a href="#contacts" class="btn btn--primary nav__cta">Замовити зйомку</a>
@@ -87,7 +85,7 @@
           </div>
         </div>
 
-        <!-- Щоб поставити своє фото: додайте style="background-image:url(images/hero.jpg)" до .hero__media -->
+        <!-- Фонове фото задається в style.css (блок «Фонові фото зі зйомок») -->
         <div class="hero__media reveal" id="heroMedia">
           <span class="leak leak--1" aria-hidden="true"></span>
           <span class="leak leak--2" aria-hidden="true"></span>
@@ -244,257 +242,8 @@
       </div>
     </section>
 
-    <!-- ============ VIDEO CATALOG (Reels) ============ -->
-    <!--
-      Як додати відео: у кожному <span class="reel__media"> заповніть
-        data-video="video/reels/01.mp4"   — коротке вертикальне відео (mp4, до ~5 МБ)
-        data-poster="images/reels/01.jpg" — обкладинка (кадр з відео)
-      і змініть «Назва проєкту». Категорія — атрибут data-category у кнопки .reel.
-    -->
-    <section class="reels" id="video">
-      <div class="reels__sticky">
-        <div class="reels__bg" aria-hidden="true"><span id="reelsBg">REELS · REELS · REELS · REELS ·</span></div>
-        <div class="container reels__head">
-          <div class="reels__title">
-            <div class="label" data-scramble>Портфоліо · відео</div>
-            <h2 class="h2">Наші <em>Reels</em></h2>
-          </div>
-          <div class="reels__controls">
-            <div class="filters" role="group" aria-label="Фільтр відео за категорією" data-filter-group="reels">
-            <button class="chip-filter is-active" type="button" data-filter="all" aria-pressed="true">Усі</button>
-            <button class="chip-filter" type="button" data-filter="beauty" aria-pressed="false">Салони краси</button>
-            <button class="chip-filter" type="button" data-filter="food" aria-pressed="false">Кафе та ресторани</button>
-            <button class="chip-filter" type="button" data-filter="hotel" aria-pressed="false">Готелі та котеджі</button>
-            <button class="chip-filter" type="button" data-filter="clinic" aria-pressed="false">Клініки</button>
-            <button class="chip-filter" type="button" data-filter="shop" aria-pressed="false">Магазини</button>
-            </div>
-            <div class="reels__nav">
-              <span class="reels__counter"><b id="reelsCurrent">01</b> / <span id="reelsTotal">08</span></span>
-              <button class="round-btn" type="button" id="reelsPrev" aria-label="Попереднє відео"><svg viewBox="0 0 24 24"><path d="M19 12H5M11 18l-6-6 6-6"/></svg></button>
-              <button class="round-btn" type="button" id="reelsNext" aria-label="Наступне відео"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-            </div>
-          </div>
-        </div>
-
-        <div class="reels__viewport" id="reelsViewport">
-          <div class="reels__track" id="reelsTrack">
-          <!-- Reel 01: data-video="video/reels/01.mp4" data-poster="images/reels/01.jpg" -->
-          <button class="reel" type="button" data-category="beauty" aria-label="Відео 01: Салони краси">
-            <span class="reel__media" data-video="" data-poster=""></span>
-            <span class="reel__shine" aria-hidden="true"></span>
-            <span class="reel__top"><span class="reel__cat">Салони краси</span><span class="reel__rec"><i></i>00:15</span></span>
-            <span class="reel__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-            <span class="reel__bottom"><span class="reel__num">01</span><span class="reel__title">Назва проєкту</span></span>
-            <span class="reel__progress" aria-hidden="true"><i></i></span>
-          </button>
-          <!-- Reel 02: data-video="video/reels/02.mp4" data-poster="images/reels/02.jpg" -->
-          <button class="reel" type="button" data-category="food" aria-label="Відео 02: Кафе та ресторани">
-            <span class="reel__media" data-video="" data-poster=""></span>
-            <span class="reel__shine" aria-hidden="true"></span>
-            <span class="reel__top"><span class="reel__cat">Кафе та ресторани</span><span class="reel__rec"><i></i>00:22</span></span>
-            <span class="reel__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-            <span class="reel__bottom"><span class="reel__num">02</span><span class="reel__title">Назва проєкту</span></span>
-            <span class="reel__progress" aria-hidden="true"><i></i></span>
-          </button>
-          <!-- Reel 03: data-video="video/reels/03.mp4" data-poster="images/reels/03.jpg" -->
-          <button class="reel" type="button" data-category="hotel" aria-label="Відео 03: Готелі та котеджі">
-            <span class="reel__media" data-video="" data-poster=""></span>
-            <span class="reel__shine" aria-hidden="true"></span>
-            <span class="reel__top"><span class="reel__cat">Готелі та котеджі</span><span class="reel__rec"><i></i>00:18</span></span>
-            <span class="reel__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-            <span class="reel__bottom"><span class="reel__num">03</span><span class="reel__title">Назва проєкту</span></span>
-            <span class="reel__progress" aria-hidden="true"><i></i></span>
-          </button>
-          <!-- Reel 04: data-video="video/reels/04.mp4" data-poster="images/reels/04.jpg" -->
-          <button class="reel" type="button" data-category="clinic" aria-label="Відео 04: Клініки">
-            <span class="reel__media" data-video="" data-poster=""></span>
-            <span class="reel__shine" aria-hidden="true"></span>
-            <span class="reel__top"><span class="reel__cat">Клініки</span><span class="reel__rec"><i></i>00:12</span></span>
-            <span class="reel__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-            <span class="reel__bottom"><span class="reel__num">04</span><span class="reel__title">Назва проєкту</span></span>
-            <span class="reel__progress" aria-hidden="true"><i></i></span>
-          </button>
-          <!-- Reel 05: data-video="video/reels/05.mp4" data-poster="images/reels/05.jpg" -->
-          <button class="reel" type="button" data-category="shop" aria-label="Відео 05: Магазини">
-            <span class="reel__media" data-video="" data-poster=""></span>
-            <span class="reel__shine" aria-hidden="true"></span>
-            <span class="reel__top"><span class="reel__cat">Магазини</span><span class="reel__rec"><i></i>00:25</span></span>
-            <span class="reel__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-            <span class="reel__bottom"><span class="reel__num">05</span><span class="reel__title">Назва проєкту</span></span>
-            <span class="reel__progress" aria-hidden="true"><i></i></span>
-          </button>
-          <!-- Reel 06: data-video="video/reels/06.mp4" data-poster="images/reels/06.jpg" -->
-          <button class="reel" type="button" data-category="food" aria-label="Відео 06: Кафе та ресторани">
-            <span class="reel__media" data-video="" data-poster=""></span>
-            <span class="reel__shine" aria-hidden="true"></span>
-            <span class="reel__top"><span class="reel__cat">Кафе та ресторани</span><span class="reel__rec"><i></i>00:16</span></span>
-            <span class="reel__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-            <span class="reel__bottom"><span class="reel__num">06</span><span class="reel__title">Назва проєкту</span></span>
-            <span class="reel__progress" aria-hidden="true"><i></i></span>
-          </button>
-          <!-- Reel 07: data-video="video/reels/07.mp4" data-poster="images/reels/07.jpg" -->
-          <button class="reel" type="button" data-category="beauty" aria-label="Відео 07: Салони краси">
-            <span class="reel__media" data-video="" data-poster=""></span>
-            <span class="reel__shine" aria-hidden="true"></span>
-            <span class="reel__top"><span class="reel__cat">Салони краси</span><span class="reel__rec"><i></i>00:20</span></span>
-            <span class="reel__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-            <span class="reel__bottom"><span class="reel__num">07</span><span class="reel__title">Назва проєкту</span></span>
-            <span class="reel__progress" aria-hidden="true"><i></i></span>
-          </button>
-          <!-- Reel 08: data-video="video/reels/08.mp4" data-poster="images/reels/08.jpg" -->
-          <button class="reel" type="button" data-category="hotel" aria-label="Відео 08: Готелі та котеджі">
-            <span class="reel__media" data-video="" data-poster=""></span>
-            <span class="reel__shine" aria-hidden="true"></span>
-            <span class="reel__top"><span class="reel__cat">Готелі та котеджі</span><span class="reel__rec"><i></i>00:14</span></span>
-            <span class="reel__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-            <span class="reel__bottom"><span class="reel__num">08</span><span class="reel__title">Назва проєкту</span></span>
-            <span class="reel__progress" aria-hidden="true"><i></i></span>
-          </button>
-          </div>
-        </div>
-
-        <div class="container reels__foot">
-          <span class="reels__line"><i id="reelsLine"></i></span>
-          <span class="reels__hint">Гортайте — стрічка рухається разом з вами</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ PHOTO CATALOG (контактний аркуш) ============ -->
-    <!--
-      Як додати фото: у кожному <figure class="shot"> вкажіть
-        data-src="images/photos/01.jpg"   (бажано 1600px по довшій стороні, jpg/webp)
-      і змініть data-caption. Розмір у сітці: класи shot--tall (висока), shot--wide (широка) або без класу.
-    -->
-    <section class="photos" id="photo">
-      <div class="filmstrip" aria-hidden="true"></div>
-      <div class="container">
-        <div class="photos__head">
-          <div>
-            <div class="label" data-scramble>Портфоліо · фото</div>
-            <h2 class="h2">Фото <em>зі знімальних днів</em></h2>
-          </div>
-          <div class="filters" role="group" aria-label="Фільтр фото за категорією" data-filter-group="photos">
-            <button class="chip-filter is-active" type="button" data-filter="all" aria-pressed="true">Усі</button>
-            <button class="chip-filter" type="button" data-filter="beauty" aria-pressed="false">Салони краси</button>
-            <button class="chip-filter" type="button" data-filter="food" aria-pressed="false">Кафе та ресторани</button>
-            <button class="chip-filter" type="button" data-filter="hotel" aria-pressed="false">Готелі та котеджі</button>
-            <button class="chip-filter" type="button" data-filter="clinic" aria-pressed="false">Клініки</button>
-            <button class="chip-filter" type="button" data-filter="shop" aria-pressed="false">Магазини</button>
-          </div>
-        </div>
-
-        <div class="sheet" id="sheet">
-          <!-- Фото 01: data-src="images/photos/01.jpg" -->
-          <figure class="shot shot--tall" data-category="beauty" data-src="" data-caption="Салони краси · Назва проєкту">
-            <button class="shot__frame" type="button" aria-label="Відкрити фото 01: Салони краси">
-              <span class="shot__img"></span>
-              <span class="shot__zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span>
-            </button>
-            <figcaption class="shot__meta"><span>01A ▸</span><span>Салони краси</span><span>ODC 400</span></figcaption>
-          </figure>
-          <!-- Фото 02: data-src="images/photos/02.jpg" -->
-          <figure class="shot" data-category="food" data-src="" data-caption="Кафе та ресторани · Назва проєкту">
-            <button class="shot__frame" type="button" aria-label="Відкрити фото 02: Кафе та ресторани">
-              <span class="shot__img"></span>
-              <span class="shot__zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span>
-            </button>
-            <figcaption class="shot__meta"><span>02A ▸</span><span>Кафе та ресторани</span><span>ODC 400</span></figcaption>
-          </figure>
-          <!-- Фото 03: data-src="images/photos/03.jpg" -->
-          <figure class="shot shot--wide" data-category="hotel" data-src="" data-caption="Готелі та котеджі · Назва проєкту">
-            <button class="shot__frame" type="button" aria-label="Відкрити фото 03: Готелі та котеджі">
-              <span class="shot__img"></span>
-              <span class="shot__zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span>
-            </button>
-            <figcaption class="shot__meta"><span>03A ▸</span><span>Готелі та котеджі</span><span>ODC 400</span></figcaption>
-          </figure>
-          <!-- Фото 04: data-src="images/photos/04.jpg" -->
-          <figure class="shot" data-category="clinic" data-src="" data-caption="Клініки · Назва проєкту">
-            <button class="shot__frame" type="button" aria-label="Відкрити фото 04: Клініки">
-              <span class="shot__img"></span>
-              <span class="shot__zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span>
-            </button>
-            <figcaption class="shot__meta"><span>04A ▸</span><span>Клініки</span><span>ODC 400</span></figcaption>
-          </figure>
-          <!-- Фото 05: data-src="images/photos/05.jpg" -->
-          <figure class="shot shot--tall" data-category="food" data-src="" data-caption="Кафе та ресторани · Назва проєкту">
-            <button class="shot__frame" type="button" aria-label="Відкрити фото 05: Кафе та ресторани">
-              <span class="shot__img"></span>
-              <span class="shot__zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span>
-            </button>
-            <figcaption class="shot__meta"><span>05A ▸</span><span>Кафе та ресторани</span><span>ODC 400</span></figcaption>
-          </figure>
-          <!-- Фото 06: data-src="images/photos/06.jpg" -->
-          <figure class="shot" data-category="shop" data-src="" data-caption="Магазини · Назва проєкту">
-            <button class="shot__frame" type="button" aria-label="Відкрити фото 06: Магазини">
-              <span class="shot__img"></span>
-              <span class="shot__zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span>
-            </button>
-            <figcaption class="shot__meta"><span>06A ▸</span><span>Магазини</span><span>ODC 400</span></figcaption>
-          </figure>
-          <!-- Фото 07: data-src="images/photos/07.jpg" -->
-          <figure class="shot" data-category="beauty" data-src="" data-caption="Салони краси · Назва проєкту">
-            <button class="shot__frame" type="button" aria-label="Відкрити фото 07: Салони краси">
-              <span class="shot__img"></span>
-              <span class="shot__zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span>
-            </button>
-            <figcaption class="shot__meta"><span>07A ▸</span><span>Салони краси</span><span>ODC 400</span></figcaption>
-          </figure>
-          <!-- Фото 08: data-src="images/photos/08.jpg" -->
-          <figure class="shot shot--wide" data-category="hotel" data-src="" data-caption="Готелі та котеджі · Назва проєкту">
-            <button class="shot__frame" type="button" aria-label="Відкрити фото 08: Готелі та котеджі">
-              <span class="shot__img"></span>
-              <span class="shot__zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span>
-            </button>
-            <figcaption class="shot__meta"><span>08A ▸</span><span>Готелі та котеджі</span><span>ODC 400</span></figcaption>
-          </figure>
-          <!-- Фото 09: data-src="images/photos/09.jpg" -->
-          <figure class="shot" data-category="food" data-src="" data-caption="Кафе та ресторани · Назва проєкту">
-            <button class="shot__frame" type="button" aria-label="Відкрити фото 09: Кафе та ресторани">
-              <span class="shot__img"></span>
-              <span class="shot__zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span>
-            </button>
-            <figcaption class="shot__meta"><span>09A ▸</span><span>Кафе та ресторани</span><span>ODC 400</span></figcaption>
-          </figure>
-          <!-- Фото 10: data-src="images/photos/10.jpg" -->
-          <figure class="shot shot--tall" data-category="clinic" data-src="" data-caption="Клініки · Назва проєкту">
-            <button class="shot__frame" type="button" aria-label="Відкрити фото 10: Клініки">
-              <span class="shot__img"></span>
-              <span class="shot__zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span>
-            </button>
-            <figcaption class="shot__meta"><span>10A ▸</span><span>Клініки</span><span>ODC 400</span></figcaption>
-          </figure>
-          <!-- Фото 11: data-src="images/photos/11.jpg" -->
-          <figure class="shot" data-category="shop" data-src="" data-caption="Магазини · Назва проєкту">
-            <button class="shot__frame" type="button" aria-label="Відкрити фото 11: Магазини">
-              <span class="shot__img"></span>
-              <span class="shot__zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span>
-            </button>
-            <figcaption class="shot__meta"><span>11A ▸</span><span>Магазини</span><span>ODC 400</span></figcaption>
-          </figure>
-          <!-- Фото 12: data-src="images/photos/12.jpg" -->
-          <figure class="shot shot--wide" data-category="beauty" data-src="" data-caption="Салони краси · Назва проєкту">
-            <button class="shot__frame" type="button" aria-label="Відкрити фото 12: Салони краси">
-              <span class="shot__img"></span>
-              <span class="shot__zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span>
-            </button>
-            <figcaption class="shot__meta"><span>12A ▸</span><span>Салони краси</span><span>ODC 400</span></figcaption>
-          </figure>
-        </div>
-
-        <div class="photos__more">
-          <a href="https://instagram.com/one.day.content" target="_blank" rel="noopener" class="btn btn--outline">
-            Більше робіт в Instagram
-            <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-          </a>
-        </div>
-      </div>
-      <div class="filmstrip filmstrip--bottom" aria-hidden="true"></div>
-    </section>
-
     <!-- ============ FAQ ============ -->
-    <section class="section" id="faq">
+    <section class="section section--photo" id="faq">
       <div class="container faq">
         <div class="faq__intro reveal">
           <h2 class="h2">Часті<br><em>запитання</em></h2>
@@ -538,14 +287,12 @@
     <!-- ============ CONTACTS ============ -->
     <section class="section section--last" id="contacts">
       <div class="container">
-        <div class="contact-card reveal">
+        <div class="contact-card contact-card--photo reveal">
           <div class="contact-card__info">
             <div class="label" data-scramble>Контакти</div>
             <h2 class="h2">Готовий контент<br><em>без щоденної метушні</em></h2>
             <p class="lead">Заповніть форму — і ми зв’яжемось з вами найближчим часом.</p>
             <ul class="contacts">
-              <li><a href="https://instagram.com/one.day.content" target="_blank" rel="noopener">
-                <span class="icon-circle icon-circle--sm"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="0.6"/></svg></span>@one.day.content</a></li>
               <li><a href="tel:+380686141872">
                 <span class="icon-circle icon-circle--sm"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg></span>+38 (068) 614-18-72</a></li>
               <li><a href="mailto:one.day.content1@gmail.com">
@@ -605,34 +352,6 @@
   <div class="sticky-cta" id="stickyCta">
     <span>Від <b>5 000 грн</b></span>
     <a href="#contacts" class="btn btn--primary">Замовити зйомку</a>
-  </div>
-
-  <!-- Video modal -->
-  <div class="modal" id="videoModal" aria-hidden="true">
-    <div class="modal__backdrop" data-close></div>
-    <div class="modal__box" role="dialog" aria-modal="true" aria-label="Перегляд відео">
-      <button class="modal__close" type="button" aria-label="Закрити" data-close>
-        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg>
-      </button>
-      <video id="modalVideo" controls playsinline></video>
-    </div>
-  </div>
-
-  <!-- Photo lightbox -->
-  <div class="lightbox" id="lightbox" aria-hidden="true">
-    <div class="lightbox__backdrop" data-lb-close></div>
-    <div class="lightbox__box" role="dialog" aria-modal="true" aria-label="Перегляд фото">
-      <div class="lightbox__top">
-        <span class="lightbox__counter" id="lbCounter">01 / 12</span>
-        <button class="round-btn" type="button" aria-label="Закрити" data-lb-close><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
-      </div>
-      <div class="lightbox__stage" id="lbStage"></div>
-      <div class="lightbox__bottom">
-        <button class="round-btn" type="button" id="lbPrev" aria-label="Попереднє фото"><svg viewBox="0 0 24 24"><path d="M19 12H5M11 18l-6-6 6-6"/></svg></button>
-        <span class="lightbox__caption" id="lbCaption"></span>
-        <button class="round-btn" type="button" id="lbNext" aria-label="Наступне фото"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-      </div>
-    </div>
   </div>
 
   <script src="script.js"></script>

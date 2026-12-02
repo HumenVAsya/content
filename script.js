@@ -240,6 +240,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   /* ---------- Відео-модалка для портфоліо ---------- */
   const modal = $('#videoModal');
+  if (modal) {
   const video = $('#modalVideo');
   let lastFocus = null;
 
@@ -277,6 +278,7 @@ document.addEventListener('DOMContentLoaded', () => {
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape' && modal.classList.contains('is-open')) closeModal();
   });
+  }
 });
 
 /* =========================================================
